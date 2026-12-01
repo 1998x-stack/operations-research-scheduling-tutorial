@@ -320,7 +320,7 @@
         </table>
 
         <div class="warning">
-            <p><strong>最后再叮嘱一句：</strong>我曾经参与过一个"用元启发式优化港口龙门吊调度"的项目。团队里有人坚持要用当时最火的"灰狼优化算法"（Grey Wolf Optimizer），理由是"论文上都发表了，效果很好"。结果跑了两个月，效果还不如一个最简单的禁忌搜索。后来我们才发现，不是灰狼算法不好，而是我们的邻域结构设计有问题——我们把重点放在了"用什么算法"上，而忽略了"怎么定义邻域"这个更关键的问题。这个项目的教训我一直记着：<strong>调度优化的瓶颈往往不是算法本身，而是对问题结构的理解深度</strong>。</p>
+            <p><strong>最后再叮嘱一句：</strong>设想这样一个场景（教学示意）：一个团队要用元启发式优化港口龙门吊调度，有人坚持用当时最火的"灰狼优化算法"（Grey Wolf Optimizer, Mirjalili 等，2014），理由是"论文上都发表了，效果很好"。灰狼优化器与 PSO、差分进化同属"种群 + 算子"一族，换一个名字并不会自动换来更好的邻域结构——如果编码与邻域设计没做好，它完全可能不如一个朴素的禁忌搜索。于是真正的教训是：<strong>调度优化的瓶颈往往不是算法本身，而是对问题结构的理解深度</strong>。</p>
         </div>
 
         <p>好的，两章的元启发式之旅到这里就结束了。我们了解了 GA、SA、PSO、ACO 和 TS 这五种重要方法，知道了各自的优劣势，更重要的是学会了如何选择、调优和混合它们。下一章我们将进入一个全新的求解范式——<strong>约束规划（Constraint Programming）与 CP-SAT</strong>。如果说精确方法用数学规划建模，元启发式用搜索求解，那么约束规划就是两者的优雅结合。我们下一章见。</p>
@@ -331,6 +331,7 @@
                 <li>J. Kennedy, R. Eberhart. <em>Particle swarm optimization.</em> Proc. IEEE International Conference on Neural Networks (ICNN), 1995. <a href="https://doi.org/10.1109/ICNN.1995.488968" style="overflow-wrap:anywhere;">doi.org/10.1109/ICNN.1995.488968</a></li>
                 <li>M. Dorigo, V. Maniezzo, A. Colorni. <em>Ant system: optimization by a colony of cooperating agents.</em> IEEE Transactions on Systems, Man, and Cybernetics–Part B, 26(1): 29–41, 1996. <a href="https://doi.org/10.1109/3477.484436" style="overflow-wrap:anywhere;">doi.org/10.1109/3477.484436</a></li>
                 <li>C. Blum, A. Roli. <em>Metaheuristics in combinatorial optimization: Overview and conceptual comparison.</em> ACM Computing Surveys, 35(3): 268–308, 2003. <a href="https://doi.org/10.1145/937503.937505" style="overflow-wrap:anywhere;">doi.org/10.1145/937503.937505</a></li>
+                <li>S. Mirjalili, S. M. Mirjalili, A. Lewis. <em>Grey Wolf Optimizer.</em> Advances in Engineering Software, 69: 46–61, 2014. <a href="https://doi.org/10.1016/j.advengsoft.2013.12.007" style="overflow-wrap:anywhere;">doi.org/10.1016/j.advengsoft.2013.12.007</a></li>
             </ul>
         </div>
         <div class="footer-nav">
